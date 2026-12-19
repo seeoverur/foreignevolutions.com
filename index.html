@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreign Evolutions | Inflatable Characters & LED Robots in Charleston, SC</title>
+<meta name="description" content="Foreign Evolutions brings inflatable characters, LED robots and mascot entertainment to weddings, private parties, club nights and corporate events in Charleston, SC.">
+<link rel="canonical" href="https://foreignevolutions.com/">
+<meta property="og:title" content="Foreign Evolutions | Inflatable Characters & LED Robots in Charleston, SC">
+<meta property="og:description" content="Foreign Evolutions brings inflatable characters, LED robots and mascot entertainment to weddings, private parties, club nights and corporate events in Charleston, SC.">
+<meta property="og:image" content="assets/img/logo.png">
+<meta name="theme-color" content="#0b0418">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{
+  --fe-bg:#0b0418;
+  --fe-bg-2:#150a2e;
+  --fe-purple:#7b2ff7;
+  --fe-pink:#ff2bd6;
+  --fe-green:#39ff88;
+  --fe-cyan:#22e6ff;
+  --fe-gold:#ffc53d;
+  --fe-text:#f4eefe;
+  --fe-muted:#b9a9d9;
+  --fe-card:rgba(255,255,255,.05);
+  --fe-border:rgba(255,255,255,.12);
+}
+html{scroll-behavior:smooth}
+body{background:var(--fe-bg);color:var(--fe-text);font-family:'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(600px 400px at 10% 10%,rgba(123,47,247,.35),transparent 70%),
+    radial-gradient(500px 400px at 90% 30%,rgba(255,43,214,.22),transparent 70%),
+    radial-gradient(600px 500px at 50% 100%,rgba(57,255,136,.12),transparent 70%);
+}
+h1,h2,h3,.display-font{font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:-.02em}
+a{color:var(--fe-green)}
+a:hover{color:var(--fe-pink)}
+.text-muted-fe{color:var(--fe-muted)!important}
+.grad{background:linear-gradient(90deg,var(--fe-green),var(--fe-cyan) 35%,var(--fe-pink) 70%,var(--fe-gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.navbar{background:rgba(11,4,24,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--fe-border)}
+.navbar-brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 18px rgba(123,47,247,.8)}
+.navbar-brand span{font-family:'Unbounded',sans-serif;font-weight:800;font-size:1rem;color:#fff}
+.navbar .nav-link{color:var(--fe-text);font-weight:600}
+.navbar .nav-link:hover,.navbar .nav-link.active{color:var(--fe-green)}
+.navbar-toggler{border-color:var(--fe-border)}
+.navbar-toggler-icon{filter:invert(1)}
+.btn-fe{background:linear-gradient(90deg,var(--fe-pink),var(--fe-purple));color:#fff;border:0;border-radius:999px;font-weight:700;padding:.8rem 1.6rem;transition:transform .15s,box-shadow .2s}
+.btn-fe:hover{color:#fff;transform:translateY(-2px) rotate(-1deg);box-shadow:0 0 28px rgba(255,43,214,.6)}
+.btn-fe-outline{border:2px solid var(--fe-green);color:var(--fe-green);border-radius:999px;font-weight:700;padding:.7rem 1.5rem;background:transparent}
+.btn-fe-outline:hover{background:var(--fe-green);color:#0b0418}
+.sticker{display:inline-block;font-weight:700;font-size:.85rem;padding:.35rem .85rem;border-radius:999px;background:#fff;color:#0b0418;border:2px solid #0b0418;box-shadow:3px 3px 0 var(--fe-pink)}
+.sticker.green{background:var(--fe-green)}
+.sticker.cyan{background:var(--fe-cyan)}
+.sticker.gold{background:var(--fe-gold)}
+.tilt-l{transform:rotate(-4deg)}
+.tilt-r{transform:rotate(3deg)}
+.hero{padding:8.5rem 0 4rem;position:relative}
+.hero h1{font-size:clamp(2.4rem,7vw,5.2rem);line-height:1}
+.hero .lead{color:var(--fe-muted);max-width:34rem}
+.phone-frame{position:relative;border-radius:2rem;overflow:hidden;border:3px solid rgba(255,255,255,.18);box-shadow:0 0 60px rgba(123,47,247,.55),0 0 0 8px rgba(255,255,255,.03);aspect-ratio:9/16;max-width:340px;margin-inline:auto;background:#000}
+.phone-frame video{width:100%;height:100%;object-fit:cover;display:block}
+.float-sticker{position:absolute;z-index:3}
+.marquee{background:var(--fe-green);color:#0b0418;overflow:hidden;white-space:nowrap;border-block:3px solid #0b0418;transform:rotate(-1.5deg);margin:2rem -1rem}
+.marquee .track{display:inline-block;padding:.8rem 0;animation:scroll 22s linear infinite;font-family:'Unbounded',sans-serif;font-weight:800;font-size:1.25rem;text-transform:uppercase}
+.marquee .track span{margin:0 1.5rem}
+.marquee.pink{background:var(--fe-pink);color:#fff;transform:rotate(1.5deg)}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:5rem 0}
+.section-kicker{font-weight:700;color:var(--fe-green);text-transform:uppercase;letter-spacing:.15em;font-size:.8rem}
+.section-title{font-size:clamp(1.8rem,4.5vw,3rem)}
+.fe-card{background:var(--fe-card);border:1px solid var(--fe-border);border-radius:1.5rem;padding:2rem;height:100%;transition:transform .2s,border-color .2s,box-shadow .2s}
+.fe-card:hover{transform:translateY(-6px);border-color:var(--fe-pink);box-shadow:0 10px 40px rgba(255,43,214,.18)}
+.fe-card .emoji{font-size:2.6rem;line-height:1;display:inline-block;margin-bottom:1rem}
+.fe-card h3{font-size:1.2rem}
+.fe-card p{color:var(--fe-muted);margin:0}
+.reel{border-radius:1.5rem;overflow:hidden;border:2px solid var(--fe-border);aspect-ratio:9/16;background:#000;position:relative}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel .tag{position:absolute;top:.8rem;left:.8rem;z-index:2}
+.step-num{font-family:'Unbounded',sans-serif;font-weight:800;font-size:2.4rem;-webkit-text-stroke:2px var(--fe-pink);color:transparent}
+.book-wrap{background:linear-gradient(135deg,rgba(123,47,247,.25),rgba(255,43,214,.12));border:1px solid var(--fe-border);border-radius:2rem;padding:2.5rem}
+.form-control,.form-select{background:rgba(0,0,0,.35);border:1px solid var(--fe-border);color:#fff;border-radius:.9rem;padding:.8rem 1rem}
+.form-control::placeholder{color:#8f80ad}
+.form-control:focus,.form-select:focus{background:rgba(0,0,0,.5);color:#fff;border-color:var(--fe-green);box-shadow:0 0 0 .2rem rgba(57,255,136,.2)}
+.form-select option{background:var(--fe-bg-2)}
+.form-label{font-weight:600;font-size:.9rem}
+.form-check-input{background-color:rgba(0,0,0,.35);border-color:var(--fe-border)}
+.form-check-input:checked{background-color:var(--fe-pink);border-color:var(--fe-pink)}
+.contact-tile{display:flex;gap:1rem;align-items:center;text-decoration:none;color:var(--fe-text)}
+.contact-tile .ico{width:56px;height:56px;border-radius:1rem;display:grid;place-items:center;font-size:1.5rem;background:var(--fe-bg-2);border:1px solid var(--fe-border);flex:none}
+.contact-tile:hover .ico{border-color:var(--fe-green);box-shadow:0 0 18px rgba(57,255,136,.35)}
+.contact-tile small{color:var(--fe-muted);display:block}
+.cta-band{background:linear-gradient(90deg,var(--fe-purple),var(--fe-pink));border-radius:2rem;padding:3rem;text-align:center}
+.cta-band h2{font-size:clamp(1.8rem,4vw,2.8rem)}
+.cta-band .btn-light{border-radius:999px;font-weight:700;padding:.8rem 1.6rem}
+footer{border-top:1px solid var(--fe-border);padding:3rem 0 2rem;margin-top:3rem}
+footer a{color:var(--fe-muted);text-decoration:none}
+footer a:hover{color:var(--fe-green)}
+footer .social a{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--fe-border);margin-right:.4rem;font-size:1.1rem;color:#fff}
+.mobile-book{display:none;position:fixed;bottom:0;left:0;right:0;z-index:1030;padding:.6rem;background:rgba(11,4,24,.92);backdrop-filter:blur(10px);border-top:1px solid var(--fe-border)}
+@media(max-width:767px){.mobile-book{display:flex;gap:.5rem}body{padding-bottom:70px}}
+@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"Foreign Evolutions","description":"Inflatable characters, LED robots and mascot entertainment for weddings, private parties, club and corporate events.","telephone":"+1-843-518-9915","email":"Foreignevolutions@gmail.com","areaServed":"Charleston, SC","address":{"@type":"PostalAddress","addressLocality":"Charleston","addressRegion":"SC","addressCountry":"US"},"sameAs":["https://www.instagram.com/foreignevolutions","https://www.tiktok.com/@foreign_evolutions"]}
+</script>
+</head>
+<body>
+<nav class="navbar navbar-expand-md fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><img src="assets/img/logo.png" alt="Foreign Evolutions logo"><span>FOREIGN EVOLUTIONS</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-md-2"><a class="btn btn-fe btn-sm" href="index.html#book">Book Now 🚀</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="sticker green tilt-l mb-3">📍 Charleston, SC + surrounding areas</span>
+        <h1 class="mt-3">You Bring the Crowd.<br><span class="grad">We Bring the Energy.</span></h1>
+        <p class="lead mt-4">Inflatable characters, LED robots and mascot entertainment that turn weddings, private parties, club nights and corporate events into the moment everyone posts about.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#book" class="btn btn-fe btn-lg">Book Your Event 🚀</a>
+          <a href="tel:+18435189915" class="btn btn-fe-outline btn-lg"><i class="bi bi-telephone"></i> (843) 518-9915</a>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <span class="sticker">👽 Inflatables</span>
+          <span class="sticker cyan">🤖 LED Robots</span>
+          <span class="sticker gold">🥂 Event Entertainment</span>
+        </div>
+      </div>
+      <div class="col-lg-5 position-relative">
+        <span class="sticker gold tilt-r float-sticker" style="top:-10px;right:10%">POV: you booked us 👀</span>
+        <div class="phone-frame">
+          <video src="assets/video/welcome-foreign-evolutions.mp4" poster="assets/img/welcome-foreign-evolutions-8.jpg" autoplay muted loop playsinline aria-label="Foreign Evolutions inflatable characters at a club night"></video>
+        </div>
+        <span class="sticker green tilt-l float-sticker" style="bottom:20px;left:5%">The night just evolved ⚡</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Weddings ✦</span><span>Private Parties ✦</span><span>Club Nights ✦</span><span>Corporate Events ✦</span><span>Birthdays ✦</span><span>Festivals ✦</span><span>Weddings ✦</span><span>Private Parties ✦</span><span>Club Nights ✦</span><span>Corporate Events ✦</span><span>Birthdays ✦</span><span>Festivals ✦</span><span>Weddings ✦</span><span>Private Parties ✦</span><span>Club Nights ✦</span><span>Corporate Events ✦</span><span>Birthdays ✦</span><span>Festivals ✦</span><span>Weddings ✦</span><span>Private Parties ✦</span><span>Club Nights ✦</span><span>Corporate Events ✦</span><span>Birthdays ✦</span><span>Festivals ✦</span></div></div>
+
+<section id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-kicker">What We Bring</div>
+      <h2 class="section-title mt-2">Entertainment That <span class="grad">Changes the Energy</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="fe-card"><span class="emoji">👽</span><h3>Inflatable Characters</h3><p>Sharks, aliens, birds and more crashing the dance floor. Instant laughs, instant content.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="fe-card"><span class="emoji">🤖</span><h3>LED Robots</h3><p>Light-up robot performers that hype the crowd, hit the dance floor and own the photos.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="fe-card"><span class="emoji">🦬</span><h3>Mascot Characters</h3><p>Costumed mascots that mingle, pose and keep guests of every age entertained.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="fe-card"><span class="emoji">🥂</span><h3>Event Entertainment</h3><p>Grand entrances, sparkler moments and crowd interaction built around your timeline.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pt-0">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5">
+        <div class="section-kicker">Made For Every Room</div>
+        <h2 class="section-title mt-2">Club, Private &amp; <span class="grad">Corporate Events</span></h2>
+        <p class="text-muted-fe mt-3">Reception dance floors in downtown Charleston. Bottle-service nights on King Street. Backyard birthdays in Mount Pleasant. Company parties and brand activations across the Lowcountry. The vibe changes the second we walk in.</p>
+        <ul class="list-unstyled d-grid gap-2 mt-4">
+          <li>💍 <strong>Weddings</strong> <span class="text-muted-fe">— reception entrances and late-night dance floor hype</span></li>
+          <li>🎂 <strong>Private Parties</strong> <span class="text-muted-fe">— birthdays, bachelorettes, graduations</span></li>
+          <li>🪩 <strong>Club Events</strong> <span class="text-muted-fe">— bottle presentations and peak-hour takeovers</span></li>
+          <li>🏢 <strong>Corporate</strong> <span class="text-muted-fe">— holiday parties, launches and promos</span></li>
+        </ul>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-6"><div class="reel"><span class="sticker tag">🪩 Club Night</span><video src="assets/video/change-the-atmosphere.mp4" poster="assets/img/change-the-atmosphere-8.jpg" autoplay muted loop playsinline aria-label="Inflatable character dancing with guests at a club"></video></div></div>
+          <div class="col-6 mt-5"><div class="reel"><span class="sticker green tag">☀️ Outdoor Party</span><video src="assets/video/night-evolved.mp4" poster="assets/img/night-evolved-8.jpg" autoplay muted loop playsinline aria-label="Inflatable characters partying with an outdoor crowd"></video></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee pink" aria-hidden="true"><div class="track"><span>Ready to evolve your event? 🚀</span><span>DM “EVOLVE” to book 👽</span><span>Charleston’s premier party &amp; event support 🍾</span><span>Ready to evolve your event? 🚀</span><span>DM “EVOLVE” to book 👽</span><span>Charleston’s premier party &amp; event support 🍾</span><span>Ready to evolve your event? 🚀</span><span>DM “EVOLVE” to book 👽</span><span>Charleston’s premier party &amp; event support 🍾</span><span>Ready to evolve your event? 🚀</span><span>DM “EVOLVE” to book 👽</span><span>Charleston’s premier party &amp; event support 🍾</span></div></div>
+
+<section>
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-kicker">How Booking Works</div>
+      <h2 class="section-title mt-2">Three Steps to <span class="grad">Lift-Off</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="fe-card"><div class="step-num">01</div><h3 class="mt-2">Send Your Details</h3><p>Date, venue, guest count and the characters you want. Use the form below, call, or DM “EVOLVE.”</p></div></div>
+      <div class="col-md-4"><div class="fe-card"><div class="step-num">02</div><h3 class="mt-2">Lock In Your Lineup</h3><p>We confirm availability, build the plan around your timeline and send your quote.</p></div></div>
+      <div class="col-md-4"><div class="fe-card"><div class="step-num">03</div><h3 class="mt-2">We Pull Up</h3><p>We arrive, suit up and change the energy. You enjoy the party.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="container">
+    <div class="book-wrap">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="section-kicker">Book Now</div>
+          <h2 class="section-title mt-2">Evolve <span class="grad">Your Event</span></h2>
+          <p class="text-muted-fe mt-3">Fill this out and it opens a pre-written email to our team. Prefer to talk? Call or text anytime.</p>
+          <div class="d-grid gap-3 mt-4">
+            <a class="contact-tile" href="tel:+18435189915"><span class="ico">📞</span><span><small>Call or text</small>(843) 518-9915</span></a>
+            <a class="contact-tile" href="https://www.instagram.com/foreignevolutions" target="_blank" rel="noopener"><span class="ico">📲</span><span><small>Instagram DM</small>Send “EVOLVE”</span></a>
+            <a class="contact-tile" href="https://docs.google.com/forms/d/1RBBKGhlugbeFMQKx4QT1u11CRU2XUghPlaLxEaN1OMg/viewform" target="_blank" rel="noopener"><span class="ico">📝</span><span><small>Full details form</small>Service Request Form</span></a>
+            <a class="contact-tile" href="https://drive.google.com/file/d/18Kyc5ZC2iggdF1E8VD3RoALw_HW5Ch5J/view?usp=sharing" target="_blank" rel="noopener"><span class="ico">📋</span><span><small>See what we offer</small>View Service Menu</span></a>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <form id="bookingForm" class="row g-3" novalidate>
+            <div class="col-md-6"><label class="form-label" for="name">Name *</label><input class="form-control" id="name" required placeholder="Your name"></div>
+            <div class="col-md-6"><label class="form-label" for="phone">Phone *</label><input class="form-control" id="phone" type="tel" required placeholder="(843) 555-0123"></div>
+            <div class="col-md-6"><label class="form-label" for="email">Email *</label><input class="form-control" id="email" type="email" required placeholder="you@email.com"></div>
+            <div class="col-md-6"><label class="form-label" for="type">Event Type *</label>
+              <select class="form-select" id="type" required>
+                <option value="">Choose one</option><option>Wedding</option><option>Private Party</option><option>Birthday</option><option>Bachelorette / Bachelor</option><option>Club Event</option><option>Corporate Event</option><option>Other</option>
+              </select></div>
+            <div class="col-md-4"><label class="form-label" for="date">Event Date *</label><input class="form-control" id="date" type="date" required></div>
+            <div class="col-md-4"><label class="form-label" for="time">Start Time</label><input class="form-control" id="time" type="time"></div>
+            <div class="col-md-4"><label class="form-label" for="guests">Guest Count</label><input class="form-control" id="guests" type="number" min="1" placeholder="100"></div>
+            <div class="col-12"><label class="form-label" for="venue">Venue / City *</label><input class="form-control" id="venue" required placeholder="Venue name, Charleston SC"></div>
+            <div class="col-12">
+              <span class="form-label d-block mb-2">What do you want? 👀</span>
+              <div class="d-flex flex-wrap gap-3">
+                <div class="form-check"><input class="form-check-input svc" type="checkbox" id="s1" value="Inflatable Characters"><label class="form-check-label" for="s1">👽 Inflatable Characters</label></div>
+                <div class="form-check"><input class="form-check-input svc" type="checkbox" id="s2" value="LED Robots"><label class="form-check-label" for="s2">🤖 LED Robots</label></div>
+                <div class="form-check"><input class="form-check-input svc" type="checkbox" id="s3" value="Mascot Characters"><label class="form-check-label" for="s3">🦬 Mascots</label></div>
+                <div class="form-check"><input class="form-check-input svc" type="checkbox" id="s4" value="Event Entertainment Package"><label class="form-check-label" for="s4">🥂 Full Package</label></div>
+              </div>
+            </div>
+            <div class="col-12"><label class="form-label" for="notes">Tell us the vibe</label><textarea class="form-control" id="notes" rows="4" placeholder="Grand entrance at 9pm, sparkler send-off, theme, etc."></textarea></div>
+            <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="agree" required><label class="form-check-label small text-muted-fe" for="agree">I agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</label></div></div>
+            <div class="col-12"><button class="btn btn-fe btn-lg w-100" type="submit">Send Booking Request 🚀</button>
+              <div id="formMsg" class="small mt-2 text-muted-fe" role="status"></div></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pt-0">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Your Event, Evolved.</h2>
+      <p class="mt-2 mb-4">DM “EVOLVE” on Instagram or call (843) 518-9915.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a class="btn btn-light" href="https://www.instagram.com/foreignevolutions" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> DM “EVOLVE”</a>
+        <a class="btn btn-outline-light rounded-pill fw-bold px-4" href="tel:+18435189915"><i class="bi bi-telephone"></i> Call Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <a href="index.html" class="d-flex align-items-center gap-2 mb-3 text-white"><img src="assets/img/logo.png" alt="" width="54" height="54" class="rounded-circle"><span class="display-font">FOREIGN EVOLUTIONS</span></a>
+        <p class="text-muted-fe mb-3">Inflatable characters, LED robots and mascot entertainment for weddings, private parties, club nights and corporate events in Charleston, SC and surrounding areas.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/foreignevolutions" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.tiktok.com/@foreign_evolutions" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="mailto:Foreignevolutions@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          <a href="tel:+18435189915" aria-label="Call"><i class="bi bi-telephone"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <h6 class="display-font mb-3">Explore</h6>
+        <ul class="list-unstyled d-grid gap-2">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#book">Book an Event</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h6 class="display-font mb-3">Reach Us</h6>
+        <ul class="list-unstyled d-grid gap-2">
+          <li><a href="tel:+18435189915">(843) 518-9915</a></li>
+          <li><a class="text-break" href="mailto:Foreignevolutions@gmail.com">Foreignevolutions@gmail.com</a></li>
+          <li><a href="https://drive.google.com/file/d/18Kyc5ZC2iggdF1E8VD3RoALw_HW5Ch5J/view?usp=sharing" target="_blank" rel="noopener">Service Menu</a></li>
+          <li>📍 Charleston, SC + surrounding areas</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-muted-fe">
+      <span>&copy; <span id="yr"></span> Foreign Evolutions. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy Policy</a> &nbsp;•&nbsp; <a href="terms.html">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-book">
+  <a href="tel:+18435189915" class="btn btn-fe-outline flex-fill py-2"><i class="bi bi-telephone"></i> Call</a>
+  <a href="index.html#book" class="btn btn-fe flex-fill py-2">Book Now 🚀</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const f=this, msg=document.getElementById('formMsg');
+  if(!f.checkValidity()){f.classList.add('was-validated');msg.textContent='Fill in the required fields (*) first.';return;}
+  const v=id=>document.getElementById(id).value.trim();
+  const svcs=[...document.querySelectorAll('.svc:checked')].map(c=>c.value).join(', ')||'Not sure yet';
+  const body=`Name: ${v('name')}\nPhone: ${v('phone')}\nEmail: ${v('email')}\nEvent type: ${v('type')}\nDate: ${v('date')}\nStart time: ${v('time')}\nGuests: ${v('guests')}\nVenue/City: ${v('venue')}\nServices: ${svcs}\n\nDetails:\n${v('notes')}`;
+  const subject=`Booking Request – ${v('type')} on ${v('date')}`;
+  window.location.href=`mailto:Foreignevolutions@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  msg.innerHTML='Your email app should open with everything filled in. Nothing opened? Call or text <a href="tel:+18435189915">(843) 518-9915</a>.';
+});
+</script>
+</body>
+</html>
